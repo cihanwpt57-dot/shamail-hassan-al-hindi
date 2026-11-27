@@ -5,7 +5,7 @@ Automatische Transkripte der YouTube-Playlist
 von فضيلة الشيخ حسان الهندي (Shaykh Hassan al-Hindi): Erläuterung der *al-Shamā'il al-Muḥammadiyya*
 von Imam al-Tirmidhi, Kapitel für Kapitel, auf Arabisch (Fusha).
 
-- **Stand: 20 von 40 VortrÃ¤gen (6.3 h Audio), der Rest folgt**
+- **Stand: 20 von 40 Vorträgen (6.3 h Audio), der Rest folgt**
 - Transkribiert mit faster-whisper **large-v3** (Arabisch), November 2026
 - Nur für den privaten Gebrauch. Die Rechte an den Vorträgen liegen beim Sprecher bzw. Kanal.
 
