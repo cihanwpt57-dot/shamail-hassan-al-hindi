@@ -1,0 +1,182 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "المقدمة",
+  "video_id": "VJJptogxF_w",
+  "dauer_s": 1257,
+  "datei": "vortraege/001-vortrag.md",
+  "rohdaten": "rohdaten/001-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "خلق رسول الله صلى الله عليه وسلم",
+  "video_id": "aXzhgJhyv2M",
+  "dauer_s": 1111,
+  "datei": "vortraege/002-vortrag.md",
+  "rohdaten": "rohdaten/002-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "تتمه ذكر خلقه صلى الله عليه وسلم",
+  "video_id": "yXPXWFPumwQ",
+  "dauer_s": 826,
+  "datei": "vortraege/003-vortrag.md",
+  "rohdaten": "rohdaten/003-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "خاتم النبوة",
+  "video_id": "VkpUv0tjOJA",
+  "dauer_s": 1115,
+  "datei": "vortraege/004-vortrag.md",
+  "rohdaten": "rohdaten/004-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "ذكر شعره صلى الله عليه وسلم",
+  "video_id": "BpT_q0yJ8PU",
+  "dauer_s": 1041,
+  "datei": "vortraege/005-vortrag.md",
+  "rohdaten": "rohdaten/005-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "ذكر شيبه صلى الله عليه وسلم",
+  "video_id": "aH614JLwoH0",
+  "dauer_s": 557,
+  "datei": "vortraege/006-vortrag.md",
+  "rohdaten": "rohdaten/006-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "في خضابه وكحله",
+  "video_id": "9xVbeViDrBc",
+  "dauer_s": 861,
+  "datei": "vortraege/007-vortrag.md",
+  "rohdaten": "rohdaten/007-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "في لباسه صلى الله عليه وسلم",
+  "video_id": "TmtuaJiGqew",
+  "dauer_s": 1459,
+  "datei": "vortraege/008-vortrag.md",
+  "rohdaten": "rohdaten/008-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "في خفه صلى الله عليه وسلم",
+  "video_id": "61cs3gPBgUY",
+  "dauer_s": 1549,
+  "datei": "vortraege/009-vortrag.md",
+  "rohdaten": "rohdaten/009-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "ذكر خاتم الرسول صلى الله عليه وسلم",
+  "video_id": "HbzIkTXvEeQ",
+  "dauer_s": 1253,
+  "datei": "vortraege/010-vortrag.md",
+  "rohdaten": "rohdaten/010-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "صفة سيف الرسول صلى الله عليه وسلم",
+  "video_id": "F6VXidybEh4",
+  "dauer_s": 859,
+  "datei": "vortraege/011-vortrag.md",
+  "rohdaten": "rohdaten/011-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "عمامة رسول الله",
+  "video_id": "NxASPfnGW6Y",
+  "dauer_s": 1419,
+  "datei": "vortraege/012-vortrag.md",
+  "rohdaten": "rohdaten/012-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "إزار رسول الله صلى الله عليه وسلم",
+  "video_id": "pQRtIrljoCo",
+  "dauer_s": 1093,
+  "datei": "vortraege/013-vortrag.md",
+  "rohdaten": "rohdaten/013-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "باب ما جاء في مشية الرسول صلى الله عليه و سلم",
+  "video_id": "BibKgBlXosA",
+  "dauer_s": 1102,
+  "datei": "vortraege/014-vortrag.md",
+  "rohdaten": "rohdaten/014-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "باب ماجاء في عيش رسول الله صلى الله عليه وسلم",
+  "video_id": "xKsyUMUjEPA",
+  "dauer_s": 1259,
+  "datei": "vortraege/015-vortrag.md",
+  "rohdaten": "rohdaten/015-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "باب ما جاء في صفة أكل رسول صلى الله عليه وسلم",
+  "video_id": "HQN7pfVDosw",
+  "dauer_s": 1110,
+  "datei": "vortraege/016-vortrag.md",
+  "rohdaten": "rohdaten/016-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "باب ما جاء في إدام رسول الله",
+  "video_id": "fVRGQaa6xPI",
+  "dauer_s": 1591,
+  "datei": "vortraege/017-vortrag.md",
+  "rohdaten": "rohdaten/017-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "باب ما جاء في صفة وضوء رسول الله صلى الله عليه وسلم",
+  "video_id": "lFV2VbeO86Q",
+  "dauer_s": 1300,
+  "datei": "vortraege/018-vortrag.md",
+  "rohdaten": "rohdaten/018-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "باب ما جاء في قدح رسول الله صلى الله عليه وسلم",
+  "video_id": "dg3cMxf_UlE",
+  "dauer_s": 882,
+  "datei": "vortraege/019-vortrag.md",
+  "rohdaten": "rohdaten/019-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "باب ما جاء في صفة شرب رسول الله صلى الله عليه وسلم",
+  "video_id": "NNSjgAjhg3Q",
+  "dauer_s": 1161,
+  "datei": "vortraege/020-vortrag.md",
+  "rohdaten": "rohdaten/020-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ }
+]
