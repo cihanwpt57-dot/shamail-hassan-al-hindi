@@ -5,7 +5,7 @@ Automatische Transkripte der YouTube-Playlist
 von فضيلة الشيخ حسان الهندي (Shaykh Hassan al-Hindi): Erläuterung der *al-Shamā'il al-Muḥammadiyya*
 von Imam al-Tirmidhi, Kapitel für Kapitel, auf Arabisch (Fusha).
 
-- **Stand: 20 von 40 Vorträgen (6.3 h Audio), der Rest folgt**
+- **40 Vorträge, rund 13.9 Stunden Audio (vollständig)**
 - Transkribiert mit faster-whisper **large-v3** (Arabisch), November 2026
 - Nur für den privaten Gebrauch. Die Rechte an den Vorträgen liegen beim Sprecher bzw. Kanal.
 
@@ -32,8 +32,8 @@ Jeder Absatz beginnt mit einem Zeitstempel, der direkt zur Stelle im YouTube-Vid
 - Whisper setzt im Arabischen kaum Satzzeichen; die Absätze werden daher meist nach 120 s umbrochen.
   Die Zeitmarke ist der Start des ersten Segments.
 - Entfernt (nur in `vortraege/` und `lesen/`, nicht in `rohdaten/`): typische Whisper-Erfindungen in Stille
-  wie „ترجمة نانسي قنقر“ (Vortrag 8, Ende).
-- Zeitraum: 27.11.2026
+  wie „ترجمة نانسي قنقر“ und „اشتركوا في القناة“ (Vorträge 8, 23 und 36, jeweils am Ende).
+- Zeitraum: 27.11.2026 (Teil 1) bis 28.11.2026 (Teil 2)
 
 ## Hinweise zur Qualität
 

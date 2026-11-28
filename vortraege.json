@@ -178,5 +178,185 @@
   "datei": "vortraege/020-vortrag.md",
   "rohdaten": "rohdaten/020-vortrag.json",
   "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "باب ما جاء في تعطر رسول الله صلى الله عليه وسلم",
+  "video_id": "TosHPGqYMr0",
+  "dauer_s": 837,
+  "datei": "vortraege/021-vortrag.md",
+  "rohdaten": "rohdaten/021-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "باب ما جاء في تعطر رسول الله صلى الله عليه وسلم",
+  "video_id": "k13eX-pEiL8",
+  "dauer_s": 1774,
+  "datei": "vortraege/022-vortrag.md",
+  "rohdaten": "rohdaten/022-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "باب ما جاء في ضحك رسول الله صلى الله عليه وسلم",
+  "video_id": "I6LW1ac4pEI",
+  "dauer_s": 932,
+  "datei": "vortraege/023-vortrag.md",
+  "rohdaten": "rohdaten/023-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "باب ما جاء في صفة مزاح رسول الله",
+  "video_id": "dERBSGp4bSY",
+  "dauer_s": 1544,
+  "datei": "vortraege/024-vortrag.md",
+  "rohdaten": "rohdaten/024-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "باب ما جاء في صفة كلام رسول الله صلى الله عليه وسلم",
+  "video_id": "MrfMF7rCaFk",
+  "dauer_s": 1621,
+  "datei": "vortraege/025-vortrag.md",
+  "rohdaten": "rohdaten/025-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "باب ما جاء في كلام رسول الله صلى الله عليه وسلم",
+  "video_id": "W_uhi05tZVo",
+  "dauer_s": 1901,
+  "datei": "vortraege/026-vortrag.md",
+  "rohdaten": "rohdaten/026-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "باب ما جاء في صفة نوم رسول الله صلى الله عليه وسلم",
+  "video_id": "4ftOjgxAGU4",
+  "dauer_s": 1038,
+  "datei": "vortraege/027-vortrag.md",
+  "rohdaten": "rohdaten/027-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "باب ما جاء في عبادة رسول الله صلى الله عليه وسلم",
+  "video_id": "oHtOAlRCep8",
+  "dauer_s": 1529,
+  "datei": "vortraege/028-vortrag.md",
+  "rohdaten": "rohdaten/028-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "صلاة الضحى",
+  "video_id": "Dbd7sq83BSg",
+  "dauer_s": 405,
+  "datei": "vortraege/029-vortrag.md",
+  "rohdaten": "rohdaten/029-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "باب ما جاء في صوم رسول الله صلى الله عليه وسلم",
+  "video_id": "prhN3_cnjfU",
+  "dauer_s": 1107,
+  "datei": "vortraege/030-vortrag.md",
+  "rohdaten": "rohdaten/030-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "باب ما جاء في قراءة رسول الله صلى الله عليه وسلم",
+  "video_id": "w3LwTuzRHjA",
+  "dauer_s": 1356,
+  "datei": "vortraege/031-vortrag.md",
+  "rohdaten": "rohdaten/031-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "باب ما جاء في بكاء رسول الله صلى الله عليه وسلم",
+  "video_id": "NB6Ra4Vq86Y",
+  "dauer_s": 1191,
+  "datei": "vortraege/032-vortrag.md",
+  "rohdaten": "rohdaten/032-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "باب ما جاء في فراش رسول الله صلى الله عليه وسلم",
+  "video_id": "We4_xXAix6M",
+  "dauer_s": 1091,
+  "datei": "vortraege/033-vortrag.md",
+  "rohdaten": "rohdaten/033-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "باب ما جاء في تواضع رسول الله صلى الله عليه وسلم",
+  "video_id": "WGWKZMLjlcs",
+  "dauer_s": 1673,
+  "datei": "vortraege/034-vortrag.md",
+  "rohdaten": "rohdaten/034-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "باب ما جاء في خُلق رسول الله صلى الله عليه و سلم",
+  "video_id": "HzZ721zfvM0",
+  "dauer_s": 2087,
+  "datei": "vortraege/035-vortrag.md",
+  "rohdaten": "rohdaten/035-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "باب ما جاء في خلق رسول الله صلى الله عليه وسلم",
+  "video_id": "hyJ13wNYnQs",
+  "dauer_s": 1397,
+  "datei": "vortraege/036-vortrag.md",
+  "rohdaten": "rohdaten/036-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "باب ما جاء في حياء رسول الله صلى الله عليه وسلم",
+  "video_id": "h0igZGaenlQ",
+  "dauer_s": 1346,
+  "datei": "vortraege/037-vortrag.md",
+  "rohdaten": "rohdaten/037-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "باب ما جاء في حجامة رسول الله صلى الله عليه وسلم",
+  "video_id": "FVfBi1Gc2e8",
+  "dauer_s": 1200,
+  "datei": "vortraege/038-vortrag.md",
+  "rohdaten": "rohdaten/038-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "باب ما جاء في وفاة رسول الله صلى الله عليه وسلم",
+  "video_id": "Je5329-xaEo",
+  "dauer_s": 1752,
+  "datei": "vortraege/039-vortrag.md",
+  "rohdaten": "rohdaten/039-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "باب ما جاء في رؤية رسول الله صلى الله عليه وسلم",
+  "video_id": "M-fjqoZ3ETA",
+  "dauer_s": 1307,
+  "datei": "vortraege/040-vortrag.md",
+  "rohdaten": "rohdaten/040-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
  }
 ]

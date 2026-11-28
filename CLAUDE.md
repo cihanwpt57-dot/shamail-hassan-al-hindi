@@ -1,7 +1,7 @@
 # Hinweise für Claude
 
 Dieses Repo enthält die Transkripte einer arabischen (Fusha) Erklärung der *al-Shamā'il al-Muḥammadiyya*
-von al-Tirmidhi durch فضيلة الشيخ حسان الهندي (Shaykh Hassan al-Hindi) (Stand: 20 von 40 Vorträgen (6.3 h Audio), der Rest folgt).
+von al-Tirmidhi durch فضيلة الشيخ حسان الهندي (Shaykh Hassan al-Hindi) (40 Vorträge, rund 13.9 Stunden Audio (vollständig)).
 Der Nutzer fragt meist auf Deutsch. Ein Schwester-Repo `shamail-irshaad-sedick` enthält eine
 englische Erklärung desselben Buches (Shaykh Irshaad Sedick).
 
