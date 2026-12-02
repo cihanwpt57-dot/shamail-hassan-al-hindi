@@ -7,7 +7,7 @@ von Imam al-Tirmidhi, Kapitel für Kapitel, auf Arabisch (Fusha).
 
 - **40 Vorträge, rund 13.9 Stunden Audio (vollständig)**
 - Transkribiert mit faster-whisper **large-v3** (Arabisch), November 2026
-- Nur für den privaten Gebrauch. Die Rechte an den Vorträgen liegen beim Sprecher bzw. Kanal.
+- Inoffizielle, automatisch erzeugte Transkripte zum Studium. Die Rechte an den Vorträgen liegen beim Sprecher bzw. Kanal.
 
 ## Aufbau
 
